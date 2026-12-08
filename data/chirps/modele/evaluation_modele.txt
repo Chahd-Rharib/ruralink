@@ -1,0 +1,11 @@
+Test : prévoir un épisode fort (>= 60 mm en 3 jours) le mois suivant
+Apprentissage 1995-2017 (148104 mois-douars), test 2018-2026 (51480 mois-douars)
+
+Climatologie seule        : AUC 0.725   Brier 0.1594
+Modèle d'apprentissage    : AUC 0.666   Brier 0.1878
+Gain du modèle (Brier skill score) : -0.178
+
+Lecture : un gain négatif veut dire que la pluie des mois passés n'aide pas à prévoir les épisodes du mois
+suivant ; la climatologie (calendrier_risque.csv) est la meilleure prévision à l'échelle du mois. Pour prévoir
+un épisode quelques jours à l'avance, il faut les prévisions météo (Open-Meteo, DGM) comparées aux seuils
+de seuils_douars.csv.

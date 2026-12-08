@@ -1,0 +1,19 @@
+{
+  // F5 dans VS Code : lance le serveur RURALINK (le terminal affiche l'adresse http://localhost:3000)
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Lancer RURALINK",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start"],
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "pattern": "http://localhost:([0-9]+)",
+        "uriFormat": "http://localhost:%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
